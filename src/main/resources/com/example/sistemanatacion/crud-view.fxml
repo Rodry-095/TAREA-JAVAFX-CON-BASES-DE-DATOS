@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox fx:controller="com.example.sistemanatacion.crudcontroller" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="617.0" prefWidth="762.0" style="-fx-background-color: #F5F7FA;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <Label style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #1565C0;" text="Participantes" />
+        <GridPane hgap="25.0" prefHeight="233.0" prefWidth="773.0" style="-fx-background-color: white; -fx-background-radius: 10; -fx-border-radius: 10; -fx-border-color: #DADADA; -fx-padding: 20;" vgap="20.0">
+            <columnConstraints>
+                <ColumnConstraints hgrow="SOMETIMES" maxWidth="418.0" minWidth="10.0" prefWidth="114.0" />
+                <ColumnConstraints hgrow="SOMETIMES" maxWidth="540.0" minWidth="10.0" prefWidth="295.0" />
+                <ColumnConstraints hgrow="SOMETIMES" maxWidth="552.0" minWidth="10.0" prefWidth="335.0" />
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            </rowConstraints>
+            <children>
+                <Label style="-fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #37474F;" text="Cedula" />
+                <Label style="-fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #37474F;" text="Nombre" GridPane.rowIndex="1" />
+                <Label style="-fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #37474F;" text="Apellido" GridPane.rowIndex="2" />
+                <Label style="-fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #37474F;" text="Edad" GridPane.rowIndex="3" />
+                <Label style="-fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #37474F;" text="Correo" GridPane.rowIndex="4" />
+                <Label style="-fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #37474F;" text="Estado civil" GridPane.rowIndex="5" />
+                <TextField fx:id="txtcedula" style="-fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #D0D0D0; -fx-font-size: 13px; -fx-pref-height: 35;" GridPane.columnIndex="1" />
+                <TextField fx:id="txtnombre" style="-fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #D0D0D0; -fx-font-size: 13px; -fx-pref-height: 35;" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                <TextField fx:id="txtapellido" style="-fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #D0D0D0; -fx-font-size: 13px; -fx-pref-height: 35;" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                <TextField fx:id="txtedad" style="-fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #D0D0D0; -fx-font-size: 13px; -fx-pref-height: 35;" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                <TextField fx:id="txtcorreo" style="-fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #D0D0D0; -fx-font-size: 13px; -fx-pref-height: 35;" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+                <ComboBox fx:id="cbestadocivil" prefHeight="29.0" prefWidth="280.0" promptText="Seleccione" style="-fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #D0D0D0; -fx-font-size: 13px;" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+                <VBox prefHeight="36.0" prefWidth="200.0" spacing="8.0" GridPane.columnIndex="2">
+                    <children>
+                        <Label style="-fx-text-fill: #37474F; -fx-font-weight: bold; -fx-font-size: 13px;" text="Jornada" />
+                        <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" spacing="20.0">
+                            <children>
+                                <RadioButton fx:id="rbmatutina" mnemonicParsing="false" style="-fx-font-size: 13px;" text="Matutina">
+                                    <toggleGroup>
+                                        <ToggleGroup fx:id="jornadagroup" />
+                                    </toggleGroup></RadioButton>
+                                <RadioButton fx:id="rbvespertina" mnemonicParsing="false" style="-fx-font-size: 13;" text="Vespertina" toggleGroup="$jornadagroup" />
+                                <RadioButton fx:id="rbnocturna" mnemonicParsing="false" style="-fx-font-size: 13px;" text="Nocturna" toggleGroup="$jornadagroup" />
+                            </children>
+                        </HBox>
+                    </children>
+                    <padding>
+                        <Insets top="5.0" />
+                    </padding></VBox>
+                <Label style="-fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #37474F;" text="Categoria" GridPane.columnIndex="2" GridPane.rowIndex="1">
+                    <padding>
+                        <Insets top="20.0" />
+                    </padding>
+                </Label>
+                <ComboBox fx:id="cbcategoria" prefWidth="150.0" promptText="Selecciones categoria" style="-fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #D0D0D0; -fx-font-size: 13px;" GridPane.columnIndex="2" GridPane.rowIndex="2" />
+                <Label style="-fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #37474F;" text="Observaciones" GridPane.columnIndex="2" GridPane.rowIndex="3">
+                    <padding>
+                        <Insets top="5.0" />
+                    </padding>
+                </Label>
+                <TextArea fx:id="txtobservaciones" prefHeight="100.0" prefWidth="200.0" promptText="Observaciones" style="-fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #D0D0D0; -fx-font-size: 13px;" GridPane.columnIndex="2" GridPane.rowIndex="4" />
+            </children>
+        </GridPane>
+        <HBox alignment="CENTER" prefHeight="60.0" prefWidth="200.0" spacing="20.0">
+            <children>
+                <Button fx:id="btnguardar" mnemonicParsing="false" onAction="#onguardarclick" prefHeight="35.0" prefWidth="120.0" style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5;" text="Guardar" />
+                <Button fx:id="btnactualizar" mnemonicParsing="false" onAction="#onactualizarclick" prefHeight="35.0" prefWidth="120.0" style="-fx-background-color: #FF9800; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5;" text="Actualizar" />
+                <Button fx:id="btneliminar" mnemonicParsing="false" onAction="#oneliminarclick" prefHeight="35.0" prefWidth="120.0" style="-fx-background-color: #F44336; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5;" text="Eliminar" />
+                <Button fx:id="btnlimpiar" mnemonicParsing="false" onAction="#onlimpiarclick" prefHeight="35.0" prefWidth="120.0" style="-fx-background-color: #607D8B; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5;" text="Limpiar" />
+            </children>
+            <padding>
+                <Insets bottom="15.0" top="15.0" />
+            </padding></HBox>
+        <Label style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #1565C0;" text="Listado de Participantes" />
+        <TableView fx:id="tableview" prefHeight="200.0" prefWidth="200.0" style="-fx-border-color: #DADADA; -fx-border-radius: 8; -fx-background-radius: 8;">
+            <columns>
+                <TableColumn fx:id="colid" prefWidth="75.0" text="ID" />
+                <TableColumn fx:id="colcedula" prefWidth="75.0" text="Cedula" />
+                <TableColumn fx:id="colnombre" prefWidth="75.0" text="Nombre" />
+                <TableColumn fx:id="colapellido" prefWidth="75.0" text="Apellido" />
+                <TableColumn fx:id="coledad" prefWidth="75.0" text="Edad" />
+                <TableColumn fx:id="colcorreo" prefWidth="75.0" text="Correo" />
+                <TableColumn fx:id="colestadocivil" prefWidth="75.0" text="Estado civil" />
+                <TableColumn fx:id="coljornada" prefWidth="75.0" text="Jornada" />
+                <TableColumn fx:id="colcategoria" prefWidth="75.0" text="Categoria" />
+            </columns>
+        </TableView>
+    </children>
+</VBox>
